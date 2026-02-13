@@ -1,3 +1,4 @@
+//problem link: https://www.geeksforgeeks.org/problems/all-numbers-with-specific-difference3558/1
 class Solution {
     calSumOfDigit(n){
         let sum = 0;
